@@ -118,4 +118,4 @@ rmarkdown::render("analysis.Rmd")
  - **Top predictors:** Perimeter, ShapeFactor1, Compactness, MinorAxisLength, and MajorAxisLength account for the majority of discriminative signal; the four collinear size features (Area, Perimeter, ConvexArea, EquivDiameter) jointly capture one dominant axis of variation.
 
 ## 📝 License
-This project is shared for portfolio purposes only and may not be used for commercial purposes without permission.
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use needs my permission. The dataset keeps its own license.
